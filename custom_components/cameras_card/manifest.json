@@ -1,0 +1,18 @@
+{
+  "domain": "cameras_card",
+  "name": "Cameras Card",
+  "codeowners": [
+    "@mattu77"
+  ],
+  "config_flow": true,
+  "dependencies": [
+    "frontend",
+    "http"
+  ],
+  "documentation": "https://github.com/mattu77/ha-cameras-card",
+  "integration_type": "service",
+  "iot_class": "calculated",
+  "requirements": [],
+  "single_config_entry": true,
+  "version": "0.1.0"
+}

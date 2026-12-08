@@ -10,8 +10,8 @@ full-window view, optionally from a different, full-resolution camera entity.
 *(Screenshot with placeholder pictures.)*
 
 This repository is a small Home Assistant integration whose only job is to
-serve the card and load it in the frontend, so no dashboard resource has to be
-added by hand. It works with any camera integration; the pictures and streams
+serve the card and register it as a dashboard resource itself, so nothing has
+to be added by hand. It works with any camera integration; the pictures and streams
 are Home Assistant's own (the same player as the built-in picture cards).
 
 ## Install
